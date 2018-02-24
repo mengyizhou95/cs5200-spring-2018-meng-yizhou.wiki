@@ -1,1 +1,1 @@
-![](https://github.com/mengyizhou95/cs5200-spring-2018-meng-yizhou/cs5200_UML.png)
+![UML](https://github.com/mengyizhou95/cs5200-spring-2018-meng-yizhou/cs5200_UML.png)
