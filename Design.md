@@ -1,1 +1,0 @@
-![](https://www.processon.com/view/link/5a8de0dde4b024b99bfdfdee)
